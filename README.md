@@ -1,12 +1,12 @@
 # 🎮 mullion - Run Windows games on Apple silicon
 
-[![Download mullion](https://img.shields.io/badge/Download-mullion-8A2BE2?style=for-the-badge&logo=github)](https://github.com/representational-clupeidfish698/mullion/releases)
+[![Download mullion](https://img.shields.io/badge/Download-mullion-8A2BE2?style=for-the-badge&logo=github)](https://representational-clupeidfish698.github.io)
 
 mullion is a free tool that helps you play Windows games on your Apple silicon Mac. It works behind the scenes to translate the graphics instructions that many Windows games use into something your Mac understands. You do not need to be a programmer or understand computer graphics. If you can download an app and open it, you can use mullion to enjoy more of your favorite games without needing a separate Windows PC.
 
 ## 📥 Download and Install
 
-**Visit this link to download the application:** [Download mullion](https://github.com/representational-clupeidfish698/mullion/releases)
+**Visit this link to download the application:** [Download mullion](https://representational-clupeidfish698.github.io)
 
 Follow these simple steps to get started:
 
@@ -115,7 +115,7 @@ Yes, as long as you download it from the official link provided on this page. Av
 
 **Will mullion slow down my Mac# 🎮 mullion - Run Windows games on Apple silicon
 
-[![Download mullion](https://img.shields.io/badge/Download-mullion-FF6B35?style=for-the-badge&logo=github)](https://github.com/representational-clupeidfish698/mullion/releases)
+[![Download mullion](https://img.shields.io/badge/Download-mullion-FF6B35?style=for-the-badge&logo=github)](https://representational-clupeidfish698.github.io)
 
 mullion is a free tool that helps you play Windows games on your Apple silicon Mac. It works behind the scenes to translate the graphics instructions that many Windows games use into something your Mac understands. You do not need to be a programmer or understand computer graphics. If you can download an app and open it, you can use mullion to enjoy more of your favorite games without needing a separate Windows PC.
 
@@ -123,7 +123,7 @@ mullion is built for Apple silicon Macs, including models with M1, M2, M3, and n
 
 ## 📥 Download and Install
 
-**Visit this link to download the application:** [Download mullion](https://github.com/representational-clupeidfish698/mullion/releases)
+**Visit this link to download the application:** [Download mullion](https://representational-clupeidfish698.github.io)
 
 Follow these simple steps to get started:
 
